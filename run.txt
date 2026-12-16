@@ -1,0 +1,1 @@
+node run-automation.js --operator UDNPL --username UDLCO4004 --password "9731138001" --smartcard 3382459299
