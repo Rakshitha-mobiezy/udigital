@@ -3,7 +3,7 @@ const crypto = require('crypto');
 const LoginAutomation = require('./login-automation');
 const config = require('./config');
 
-const RESULTS_API_URL = 'YOUR_RESULTS_API_URL_HERE';   // update later
+const RESULTS_API_URL = 'https://apibng.mobiezy.in/service2/update_automation_response';   // update later
 
 async function runWithConcurrencyLimit(items, limit, worker) {
     const results = new Array(items.length);
